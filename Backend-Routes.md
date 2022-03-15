@@ -25,4 +25,4 @@
 + `PATCH /api/reviews/:id` - allows user to update a review they have written
 + `DELETE /api/reviews/:id` - allows user to delete a review they have written
 
-Note: reviews does not include a "GET" route because we will have these routes render the api/businesses/show.json.jbuilder view.
+`Note:` reviews does not include a `GET` route because we will have these routes render the `api/businesses/show.json.jbuilder` view.
