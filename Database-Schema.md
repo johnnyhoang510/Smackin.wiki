@@ -12,7 +12,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* has_many: **_:reviews_**
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* has_many: `reviews`
 
 ## `Businesses`
 
@@ -34,10 +36,11 @@
 | `created_at`   | datetime  | not null                  |
 | `updated_at`   | datetime  | not null                  |
 
-* has many: **_:reviews_**
+* index on `name, unique: true`
+* has many: `reviews`
 
 
-## Reviews
+## `Reviews`
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -49,5 +52,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* belongs_to: **_:user_**
-* belongs_to: **_:business_**
+* index on `[:user_id, :business_id]`
+* `user_id` references `users`
+* `business_id` references `businesses`
+* belongs_to: `user`
+* belongs_to: `business`
