@@ -1,4 +1,5 @@
-```{
+```js
+{
     entities: {
         users: {
             1: {
@@ -6,8 +7,7 @@
                 id: 1,
                 first_name: "Rick",
                 last_name: "Morty",
-                email: "rickandmorty@email.com",
-                review_ids: [1, 2]
+                email: "rickandmorty@email.com"
             },
             2: {
                 id: 2,
@@ -19,8 +19,7 @@
                 id: 3,
                 first_name: "John",
                 last_name: "Smith",
-                email: "johnsmith@email.com",
-                review_ids: [3, 4]
+                email: "johnsmith@email.com"
             },
             4: {
                 id: 4,
@@ -39,8 +38,7 @@
                 state: "PA",
                 zip_code: 00000,
                 phone_number: 1234567890,
-                website: "www.paddyspub.com",
-                review_ids: [1, 2]
+                website: "www.paddyspub.com"
             },
             2: {
                 id: 2,
@@ -51,8 +49,7 @@
                 state: "CA",
                 zip_code: 00000,
                 phone_number: 9876543210,
-                website: "www.pizzamyheart.com",
-                review_ids: [3]
+                website: "www.pizzamyheart.com"
             }
         },
         reviews: {
@@ -89,3 +86,4 @@
         }
     }
 }
+```
