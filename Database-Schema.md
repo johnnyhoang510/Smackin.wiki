@@ -30,7 +30,7 @@
 | `category`     | string    | not null                  |
 | `website`      | string    |                           |
 | `lat`          | decimal   | not null (latitude)       |
-| `long`         | decimal   | not null (longitude)      |
+| `lng`         | decimal   | not null (longitude)      |
 | `price`        | string    |                           |
 | `hours`        | string    |                           |
 | `created_at`   | datetime  | not null                  |
