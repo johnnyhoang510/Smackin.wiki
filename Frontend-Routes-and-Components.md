@@ -6,7 +6,7 @@
 + `/signup`
   + `SessionForm`
 
-+ `/users/:user_id/reviews`
++ `/profile`
   + `UserReviewsIndex`
     + `UserReviewsIndexItem`
 
