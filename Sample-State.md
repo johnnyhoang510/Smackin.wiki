@@ -5,26 +5,26 @@
             1: {
               
                 id: 1,
-                first_name: "Rick",
-                last_name: "Morty",
+                firstName: "Rick",
+                lastName: "Morty",
                 email: "rickandmorty@email.com"
             },
             2: {
                 id: 2,
-                first_name: "Steph",
-                last_name: "Curry",
+                firstName: "Steph",
+                lastName: "Curry",
                 email: "stephcurry@email.com"
             },
             3: {
                 id: 3,
-                first_name: "John",
-                last_name: "Smith",
+                firstName: "John",
+                lastName: "Smith",
                 email: "johnsmith@email.com"
             },
             4: {
                 id: 4,
-                first_name: "Chuck",
-                last_name: "Norris",
+                firstName: "Chuck",
+                lastName: "Norris",
                 email: "chucknorris@email.com",
             }
         },
@@ -36,8 +36,8 @@
                 address: "123 Sunny Ave",
                 city: "Philadelphia",
                 state: "PA",
-                zip_code: 00000,
-                phone_number: 1234567890,
+                zipCode: 00000,
+                phoneNumber: 1234567890,
                 website: "www.paddyspub.com"
             },
             2: {
@@ -47,30 +47,30 @@
                 address: "123 Fake St",
                 city: "Emeryville",
                 state: "CA",
-                zip_code: 00000,
-                phone_number: 9876543210,
+                zipCode: 00000,
+                phoneNumber: 9876543210,
                 website: "www.pizzamyheart.com"
             }
         },
         reviews: {
             1: {
                 id: 1,
-                author_id: 1,
-                business_id: 1,
+                authorId: 1,
+                businessId: 1,
                 body: "They have a great selection of beers! Would definitely come back here",
                 rating: 5
             },
             2: {
                 id: 2,
-                author_id: 2,
-                business_id: 2,
+                authorId: 2,
+                businessId: 2,
                 body: "Pizza was cold...",
                 rating: 1
             },
             3: {
                 id: 3,
-                author_id: 4,
-                business_id: 2,
+                authorId: 4,
+                businessId: 2,
                 body: "The service was great. The food, not so much",
                 rating: 2
             }
