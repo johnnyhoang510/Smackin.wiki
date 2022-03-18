@@ -12,15 +12,15 @@ Smackin is a Yelp clone, which is a platform that allows users to search for all
 * Business pages will include basic information such as location, hours, prices, etc.
 * Users can view ratings/reviews that belong to each business
 
-### 4. Search/filters(03/22/22, 2 days)
+### 4. Reviews/ratings(03/24/22, 2 days)
+* Logged in users will be able to write their own reviews and leave ratings
+* Any user will be able to view reviews and ratings
+
+### 5. Search/filters(03/22/22, 2 days)
 * Users will be able to search for businesses by name or category
 * Users can add filters to their search results to narrow down their search
 * Search results will return a list of businesses along with map of each location
 * All users can use the search function (even when not logged in)
-
-### 5. Reviews/ratings(03/24/22, 2 days)
-* Logged in users will be able to write their own reviews and leave ratings
-* Any user will be able to view reviews and ratings
 
 ### 6. Map(03/26/22, 2 days)
 * A map is displayed with each business page
