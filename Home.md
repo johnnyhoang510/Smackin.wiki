@@ -4,7 +4,7 @@ Welcome to the Smackin wiki!
 
 [Smackin Live]()
 
-+ [MVP List](mvp-list)
++ [MVP List](https://smackin.herokuapp.com/)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
