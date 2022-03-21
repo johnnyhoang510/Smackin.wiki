@@ -2,9 +2,9 @@ Welcome to the Smackin wiki!
 
 # Smackin Design Documents
 
-[Smackin Live]()
+[Smackin Live](https://smackin.herokuapp.com/)
 
-+ [MVP List](https://smackin.herokuapp.com/)
++ [MVP List](mvp-list)
 + [Database Schema](database-schema)
 + [Sample State](sample-state)
 + [Frontend Routes and Components](frontend-routes-and-components)
